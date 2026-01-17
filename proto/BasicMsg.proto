@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+package NetworkMessages;
+
+message ClientMessage {
+  oneof msg {
+    C2S_Login c2s_login = 1;
+    C2S_Logout c2s_logout = 2;
+    C2S_Ping c2s_ping = 3;
+  }
+}
+
+
+message ServerMessage {
+  oneof msg {
+    S2C_LoginRet s2c_login_result = 1;
+    S2C_Pong s2c_pong = 2;
+  }
+}
+
+message C2S_Ping{
+	int64 timestamp = 1;
+	int32 index = 2;
+}
+
+message S2C_Pong{
+	int64 receiveTimestamp = 1;
+	int64 sendTimestamp = 2;
+	int32 index = 3;
+}
+
+message C2S_Login{
+	int32 playerId = 1;
+}
+
+message C2S_Logout{
+	int32 playerId = 1;
+}
+
+message S2C_LoginRet{
+	int32 playerId = 1;
+}

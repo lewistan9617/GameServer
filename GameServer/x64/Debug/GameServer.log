@@ -1,0 +1,448 @@
+﻿  BasicMsg.pb.cc
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\base\nullability.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“BasicMsg.pb.cc”)
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\coded_stream.h(1277,28): warning C4251: “google::protobuf::io::CodedOutputStream::default_serialization_deterministic_”:“std::atomic<bool>”需要有 dll 接口以供“google::protobuf::io::CodedOutputStream”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<bool>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\port.h(430,23): warning C4251: “google::protobuf::internal::RealDebugCounter::counter_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::RealDebugCounter”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(378,22): warning C4251: “google::protobuf::internal::SerialArena::ptr_”:“std::atomic<char *>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<char *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(386,22): warning C4251: “google::protobuf::internal::SerialArena::cleanup_list_”:“google::protobuf::internal::cleanup::ChunkList”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\arena_cleanup.h(59,7):
+      参见“google::protobuf::internal::cleanup::ChunkList”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(389,29): warning C4251: “google::protobuf::internal::SerialArena::string_block_”:“std::atomic<google::protobuf::internal::StringBlock *>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<google::protobuf::internal::StringBlock *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(394,23): warning C4251: “google::protobuf::internal::SerialArena::string_block_unused_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(396,28): warning C4251: “google::protobuf::internal::SerialArena::head_”:“std::atomic<google::protobuf::internal::ArenaBlock *>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<google::protobuf::internal::ArenaBlock *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(397,23): warning C4251: “google::protobuf::internal::SerialArena::space_used_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(398,23): warning C4251: “google::protobuf::internal::SerialArena::space_allocated_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(142,29): warning C4251: “google::protobuf::internal::ThreadSafeArena::alloc_policy_”:“google::protobuf::internal::TaggedAllocationPolicyPtr”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\arena_allocation_policy.h(41,7):
+      参见“google::protobuf::internal::TaggedAllocationPolicyPtr”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(143,30): warning C4251: “google::protobuf::internal::ThreadSafeArena::arena_stats_”:“google::protobuf::internal::ThreadSafeArenaStatsHandle”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\arenaz_sampler.h(175,7):
+      参见“google::protobuf::internal::ThreadSafeArenaStatsHandle”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(146,15): warning C4251: “google::protobuf::internal::ThreadSafeArena::mutex_”:“absl::lts_20250814::Mutex”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\synchronization\mutex.h(152,48):
+      参见“absl::lts_20250814::Mutex”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(148,34): warning C4251: “google::protobuf::internal::ThreadSafeArena::head_”:“std::atomic<google::protobuf::internal::ThreadSafeArena::SerialArenaChunk *>”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<google::protobuf::internal::ThreadSafeArena::SerialArenaChunk *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(246,39): warning C4251: “google::protobuf::internal::ThreadSafeArena::lifecycle_id_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\arenastring.h(60,43): warning C4251: “google::protobuf::internal::LazyString::inited_”:“std::atomic<const std::string *>”需要有 dll 接口以供“google::protobuf::internal::LazyString”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<const std::string *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\metadata_lite.h(248,15): warning C4251: “google::protobuf::internal::LiteUnknownFieldSetter::buffer_”:“std::basic_string<char,std::char_traits<char>,std::allocator<char>>”需要有 dll 接口以供“google::protobuf::internal::LiteUnknownFieldSetter”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\xstring(527,7):
+      参见“std::basic_string<char,std::char_traits<char>,std::allocator<char>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message_lite.h(223,31): warning C4251: “google::protobuf::internal::CachedSize::atom_”:“std::atomic<int>”需要有 dll 接口以供“google::protobuf::internal::CachedSize”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<int>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message_lite.h(337,28): warning C4251: “google::protobuf::internal::ClassData::message_creator”:“google::protobuf::internal::MessageCreator”需要有 dll 接口以供“google::protobuf::internal::ClassData”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message_lite.h(80,7):
+      参见“google::protobuf::internal::MessageCreator”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267: “参数”: 从“size_t”转换到“const _Ty”，可能丢失数据
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267:         with
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267:         [
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267:             _Ty=int
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267:         ]
+  (编译源文件“BasicMsg.pb.cc”)
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\implicit_weak_message.h(85,32): warning C4251: “google::protobuf::internal::ImplicitWeakMessage::table_”:“google::protobuf::internal::TcParseTable<0,0,0,0,2>”需要有 dll 接口以供“google::protobuf::internal::ImplicitWeakMessage”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\generated_message_tctable_decl.h(492,8):
+      参见“google::protobuf::internal::TcParseTable<0,0,0,0,2>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\implicit_weak_message.h(86,33): warning C4251: “google::protobuf::internal::ImplicitWeakMessage::class_data_”:“google::protobuf::internal::ClassDataLite<1>”需要有 dll 接口以供“google::protobuf::internal::ImplicitWeakMessage”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message_lite.h(424,8):
+      参见“google::protobuf::internal::ClassDataLite<1>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(647,7): warning C4251: “google::protobuf::internal::ExtensionSet::maybe_create_lazy_extension_”:“std::atomic<google::protobuf::internal::ExtensionSet::LazyMessageExtension *(__cdecl *)(google::protobuf::Arena *)>”需要有 dll 接口以供“google::protobuf::internal::ExtensionSet”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<google::protobuf::internal::ExtensionSet::LazyMessageExtension *(__cdecl *)(google::protobuf::Arena *)>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1199,26): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_int32_t_”:“google::protobuf::RepeatedField<int>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<int>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1200,26): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_int64_t_”:“google::protobuf::RepeatedField<int64_t>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<int64_t>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1201,27): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_uint32_t_”:“google::protobuf::RepeatedField<uint32_t>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<uint32_t>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1202,27): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_uint64_t_”:“google::protobuf::RepeatedField<uint64_t>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<uint64_t>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1203,25): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_double_”:“google::protobuf::RepeatedField<double>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<double>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1204,24): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_float_”:“google::protobuf::RepeatedField<float>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<float>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1205,23): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_bool_”:“google::protobuf::RepeatedField<bool>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<bool>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2474,7): warning C4251: “google::protobuf::DescriptorPool::dispatcher_”:“std::unique_ptr<absl::lts_20250814::AnyInvocable<void (absl::lts_20250814::FunctionRef<void (void)>) const>,std::default_delete<absl::lts_20250814::AnyInvocable<void (absl::lts_20250814::FunctionRef<void (void)>) const>>>”需要有 dll 接口以供“google::protobuf::DescriptorPool”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3335,7):
+      参见“std::unique_ptr<absl::lts_20250814::AnyInvocable<void (absl::lts_20250814::FunctionRef<void (void)>) const>,std::default_delete<absl::lts_20250814::AnyInvocable<void (absl::lts_20250814::FunctionRef<void (void)>) const>>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2480,27): warning C4251: “google::protobuf::DescriptorPool::tables_”:“std::unique_ptr<google::protobuf::DescriptorPool::Tables,std::default_delete<google::protobuf::DescriptorPool::Tables>>”需要有 dll 接口以供“google::protobuf::DescriptorPool”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3335,7):
+      参见“std::unique_ptr<google::protobuf::DescriptorPool::Tables,std::default_delete<google::protobuf::DescriptorPool::Tables>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251: “google::protobuf::DescriptorPool::direct_input_files_”:“absl::lts_20250814::flat_hash_map<std::string,bool,absl::lts_20250814::container_internal::StringHash,absl::lts_20250814::container_internal::StringEq,std::allocator<std::pair<const K,V>>>”需要有 dll 接口以供“google::protobuf::DescriptorPool”的客户端使用
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:         with
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:         [
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:             K=std::string,
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:             V=bool
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:         ]
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\container\flat_hash_map.h(133,28):
+      参见“absl::lts_20250814::flat_hash_map<std::string,bool,absl::lts_20250814::container_internal::StringHash,absl::lts_20250814::container_internal::StringEq,std::allocator<std::pair<const K,V>>>”的声明
+          with
+          [
+              K=std::string,
+              V=bool
+          ]
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2497,39): warning C4251: “google::protobuf::DescriptorPool::feature_set_defaults_spec_”:“std::unique_ptr<google::protobuf::FeatureSetDefaults,std::default_delete<google::protobuf::FeatureSetDefaults>>”需要有 dll 接口以供“google::protobuf::DescriptorPool”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3335,7):
+      参见“std::unique_ptr<google::protobuf::FeatureSetDefaults,std::default_delete<google::protobuf::FeatureSetDefaults>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(235,30): warning C4251: “google::protobuf::io::CopyingInputStreamAdaptor::buffer_”:“std::unique_ptr<uint8_t [],std::default_delete<uint8_t []>>”需要有 dll 接口以供“google::protobuf::io::CopyingInputStreamAdaptor”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3462,7):
+      参见“std::unique_ptr<uint8_t [],std::default_delete<uint8_t []>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(329,30): warning C4251: “google::protobuf::io::CopyingOutputStreamAdaptor::buffer_”:“std::unique_ptr<uint8_t [],std::default_delete<uint8_t []>>”需要有 dll 接口以供“google::protobuf::io::CopyingOutputStreamAdaptor”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3462,7):
+      参见“std::unique_ptr<uint8_t [],std::default_delete<uint8_t []>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(403,28): warning C4251: “google::protobuf::io::CordInputStream::it_”:“absl::lts_20250814::Cord::CharIterator”需要有 dll 接口以供“google::protobuf::io::CordInputStream”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\strings\cord.h(626,9):
+      参见“absl::lts_20250814::Cord::CharIterator”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(487,14): warning C4251: “google::protobuf::io::CordOutputStream::cord_”:“absl::lts_20250814::Cord”需要有 dll 接口以供“google::protobuf::io::CordOutputStream”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\strings\cord.h(172,7):
+      参见“absl::lts_20250814::Cord”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(490,20): warning C4251: “google::protobuf::io::CordOutputStream::buffer_”:“absl::lts_20250814::CordBuffer”需要有 dll 接口以供“google::protobuf::io::CordOutputStream”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\strings\cord_buffer.h(105,7):
+      参见“absl::lts_20250814::CordBuffer”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\unknown_field_set.h(291,31): warning C4251: “google::protobuf::UnknownFieldSet::fields_”:“google::protobuf::RepeatedField<google::protobuf::UnknownField>”需要有 dll 接口以供“google::protobuf::UnknownFieldSet”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<google::protobuf::UnknownField>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\map.h(814,13): warning C4251: “google::protobuf::internal::UntypedMapBase::alloc_”:“google::protobuf::internal::MapAllocator<void *>”需要有 dll 接口以供“google::protobuf::internal::UntypedMapBase”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\map.h(104,7):
+      参见“google::protobuf::internal::MapAllocator<void *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message.h(1076,27): warning C4251: “google::protobuf::Reflection::tcparse_table_once_”:“absl::lts_20250814::once_flag”需要有 dll 接口以供“google::protobuf::Reflection”的客户端使用
+  (编译源文件“BasicMsg.pb.cc”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\base\call_once.h(89,7):
+      参见“absl::lts_20250814::once_flag”的声明
+  
+  ServerMain.cpp
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\base\nullability.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“ServerMain.cpp”)
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\coded_stream.h(1277,28): warning C4251: “google::protobuf::io::CodedOutputStream::default_serialization_deterministic_”:“std::atomic<bool>”需要有 dll 接口以供“google::protobuf::io::CodedOutputStream”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<bool>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\port.h(430,23): warning C4251: “google::protobuf::internal::RealDebugCounter::counter_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::RealDebugCounter”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(378,22): warning C4251: “google::protobuf::internal::SerialArena::ptr_”:“std::atomic<char *>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<char *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(386,22): warning C4251: “google::protobuf::internal::SerialArena::cleanup_list_”:“google::protobuf::internal::cleanup::ChunkList”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\arena_cleanup.h(59,7):
+      参见“google::protobuf::internal::cleanup::ChunkList”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(389,29): warning C4251: “google::protobuf::internal::SerialArena::string_block_”:“std::atomic<google::protobuf::internal::StringBlock *>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<google::protobuf::internal::StringBlock *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(394,23): warning C4251: “google::protobuf::internal::SerialArena::string_block_unused_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(396,28): warning C4251: “google::protobuf::internal::SerialArena::head_”:“std::atomic<google::protobuf::internal::ArenaBlock *>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<google::protobuf::internal::ArenaBlock *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(397,23): warning C4251: “google::protobuf::internal::SerialArena::space_used_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\serial_arena.h(398,23): warning C4251: “google::protobuf::internal::SerialArena::space_allocated_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::SerialArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(142,29): warning C4251: “google::protobuf::internal::ThreadSafeArena::alloc_policy_”:“google::protobuf::internal::TaggedAllocationPolicyPtr”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\arena_allocation_policy.h(41,7):
+      参见“google::protobuf::internal::TaggedAllocationPolicyPtr”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(143,30): warning C4251: “google::protobuf::internal::ThreadSafeArena::arena_stats_”:“google::protobuf::internal::ThreadSafeArenaStatsHandle”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\arenaz_sampler.h(175,7):
+      参见“google::protobuf::internal::ThreadSafeArenaStatsHandle”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(146,15): warning C4251: “google::protobuf::internal::ThreadSafeArena::mutex_”:“absl::lts_20250814::Mutex”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\synchronization\mutex.h(152,48):
+      参见“absl::lts_20250814::Mutex”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(148,34): warning C4251: “google::protobuf::internal::ThreadSafeArena::head_”:“std::atomic<google::protobuf::internal::ThreadSafeArena::SerialArenaChunk *>”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<google::protobuf::internal::ThreadSafeArena::SerialArenaChunk *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\thread_safe_arena.h(246,39): warning C4251: “google::protobuf::internal::ThreadSafeArena::lifecycle_id_”:“std::atomic<unsigned __int64>”需要有 dll 接口以供“google::protobuf::internal::ThreadSafeArena”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<unsigned __int64>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\arenastring.h(60,43): warning C4251: “google::protobuf::internal::LazyString::inited_”:“std::atomic<const std::string *>”需要有 dll 接口以供“google::protobuf::internal::LazyString”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<const std::string *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\metadata_lite.h(248,15): warning C4251: “google::protobuf::internal::LiteUnknownFieldSetter::buffer_”:“std::basic_string<char,std::char_traits<char>,std::allocator<char>>”需要有 dll 接口以供“google::protobuf::internal::LiteUnknownFieldSetter”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\xstring(527,7):
+      参见“std::basic_string<char,std::char_traits<char>,std::allocator<char>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message_lite.h(223,31): warning C4251: “google::protobuf::internal::CachedSize::atom_”:“std::atomic<int>”需要有 dll 接口以供“google::protobuf::internal::CachedSize”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<int>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message_lite.h(337,28): warning C4251: “google::protobuf::internal::ClassData::message_creator”:“google::protobuf::internal::MessageCreator”需要有 dll 接口以供“google::protobuf::internal::ClassData”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message_lite.h(80,7):
+      参见“google::protobuf::internal::MessageCreator”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267: “参数”: 从“size_t”转换到“const _Ty”，可能丢失数据
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267:         with
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267:         [
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267:             _Ty=int
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(145,42): warning C4267:         ]
+  (编译源文件“ServerMain.cpp”)
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\implicit_weak_message.h(85,32): warning C4251: “google::protobuf::internal::ImplicitWeakMessage::table_”:“google::protobuf::internal::TcParseTable<0,0,0,0,2>”需要有 dll 接口以供“google::protobuf::internal::ImplicitWeakMessage”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\generated_message_tctable_decl.h(492,8):
+      参见“google::protobuf::internal::TcParseTable<0,0,0,0,2>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\implicit_weak_message.h(86,33): warning C4251: “google::protobuf::internal::ImplicitWeakMessage::class_data_”:“google::protobuf::internal::ClassDataLite<1>”需要有 dll 接口以供“google::protobuf::internal::ImplicitWeakMessage”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message_lite.h(424,8):
+      参见“google::protobuf::internal::ClassDataLite<1>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(647,7): warning C4251: “google::protobuf::internal::ExtensionSet::maybe_create_lazy_extension_”:“std::atomic<google::protobuf::internal::ExtensionSet::LazyMessageExtension *(__cdecl *)(google::protobuf::Arena *)>”需要有 dll 接口以供“google::protobuf::internal::ExtensionSet”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\atomic(2113,8):
+      参见“std::atomic<google::protobuf::internal::ExtensionSet::LazyMessageExtension *(__cdecl *)(google::protobuf::Arena *)>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1199,26): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_int32_t_”:“google::protobuf::RepeatedField<int>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<int>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1200,26): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_int64_t_”:“google::protobuf::RepeatedField<int64_t>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<int64_t>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1201,27): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_uint32_t_”:“google::protobuf::RepeatedField<uint32_t>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<uint32_t>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1202,27): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_uint64_t_”:“google::protobuf::RepeatedField<uint64_t>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<uint64_t>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1203,25): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_double_”:“google::protobuf::RepeatedField<double>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<double>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1204,24): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_float_”:“google::protobuf::RepeatedField<float>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<float>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\extension_set.h(1205,23): warning C4251: “google::protobuf::internal::RepeatedPrimitiveDefaults::default_repeated_field_bool_”:“google::protobuf::RepeatedField<bool>”需要有 dll 接口以供“google::protobuf::internal::RepeatedPrimitiveDefaults”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<bool>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2474,7): warning C4251: “google::protobuf::DescriptorPool::dispatcher_”:“std::unique_ptr<absl::lts_20250814::AnyInvocable<void (absl::lts_20250814::FunctionRef<void (void)>) const>,std::default_delete<absl::lts_20250814::AnyInvocable<void (absl::lts_20250814::FunctionRef<void (void)>) const>>>”需要有 dll 接口以供“google::protobuf::DescriptorPool”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3335,7):
+      参见“std::unique_ptr<absl::lts_20250814::AnyInvocable<void (absl::lts_20250814::FunctionRef<void (void)>) const>,std::default_delete<absl::lts_20250814::AnyInvocable<void (absl::lts_20250814::FunctionRef<void (void)>) const>>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2480,27): warning C4251: “google::protobuf::DescriptorPool::tables_”:“std::unique_ptr<google::protobuf::DescriptorPool::Tables,std::default_delete<google::protobuf::DescriptorPool::Tables>>”需要有 dll 接口以供“google::protobuf::DescriptorPool”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3335,7):
+      参见“std::unique_ptr<google::protobuf::DescriptorPool::Tables,std::default_delete<google::protobuf::DescriptorPool::Tables>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251: “google::protobuf::DescriptorPool::direct_input_files_”:“absl::lts_20250814::flat_hash_map<std::string,bool,absl::lts_20250814::container_internal::StringHash,absl::lts_20250814::container_internal::StringEq,std::allocator<std::pair<const K,V>>>”需要有 dll 接口以供“google::protobuf::DescriptorPool”的客户端使用
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:         with
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:         [
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:             K=std::string,
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:             V=bool
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2493,42): warning C4251:         ]
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\container\flat_hash_map.h(133,28):
+      参见“absl::lts_20250814::flat_hash_map<std::string,bool,absl::lts_20250814::container_internal::StringHash,absl::lts_20250814::container_internal::StringEq,std::allocator<std::pair<const K,V>>>”的声明
+          with
+          [
+              K=std::string,
+              V=bool
+          ]
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\descriptor.h(2497,39): warning C4251: “google::protobuf::DescriptorPool::feature_set_defaults_spec_”:“std::unique_ptr<google::protobuf::FeatureSetDefaults,std::default_delete<google::protobuf::FeatureSetDefaults>>”需要有 dll 接口以供“google::protobuf::DescriptorPool”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3335,7):
+      参见“std::unique_ptr<google::protobuf::FeatureSetDefaults,std::default_delete<google::protobuf::FeatureSetDefaults>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(235,30): warning C4251: “google::protobuf::io::CopyingInputStreamAdaptor::buffer_”:“std::unique_ptr<uint8_t [],std::default_delete<uint8_t []>>”需要有 dll 接口以供“google::protobuf::io::CopyingInputStreamAdaptor”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3462,7):
+      参见“std::unique_ptr<uint8_t [],std::default_delete<uint8_t []>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(329,30): warning C4251: “google::protobuf::io::CopyingOutputStreamAdaptor::buffer_”:“std::unique_ptr<uint8_t [],std::default_delete<uint8_t []>>”需要有 dll 接口以供“google::protobuf::io::CopyingOutputStreamAdaptor”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\memory(3462,7):
+      参见“std::unique_ptr<uint8_t [],std::default_delete<uint8_t []>>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(403,28): warning C4251: “google::protobuf::io::CordInputStream::it_”:“absl::lts_20250814::Cord::CharIterator”需要有 dll 接口以供“google::protobuf::io::CordInputStream”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\strings\cord.h(626,9):
+      参见“absl::lts_20250814::Cord::CharIterator”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(487,14): warning C4251: “google::protobuf::io::CordOutputStream::cord_”:“absl::lts_20250814::Cord”需要有 dll 接口以供“google::protobuf::io::CordOutputStream”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\strings\cord.h(172,7):
+      参见“absl::lts_20250814::Cord”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\io\zero_copy_stream_impl_lite.h(490,20): warning C4251: “google::protobuf::io::CordOutputStream::buffer_”:“absl::lts_20250814::CordBuffer”需要有 dll 接口以供“google::protobuf::io::CordOutputStream”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\strings\cord_buffer.h(105,7):
+      参见“absl::lts_20250814::CordBuffer”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\unknown_field_set.h(291,31): warning C4251: “google::protobuf::UnknownFieldSet::fields_”:“google::protobuf::RepeatedField<google::protobuf::UnknownField>”需要有 dll 接口以供“google::protobuf::UnknownFieldSet”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\repeated_field.h(246,7):
+      参见“google::protobuf::RepeatedField<google::protobuf::UnknownField>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\map.h(814,13): warning C4251: “google::protobuf::internal::UntypedMapBase::alloc_”:“google::protobuf::internal::MapAllocator<void *>”需要有 dll 接口以供“google::protobuf::internal::UntypedMapBase”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\map.h(104,7):
+      参见“google::protobuf::internal::MapAllocator<void *>”的声明
+  
+F:\Code\vcpkg\vcpkg\installed\x64-windows\include\google\protobuf\message.h(1076,27): warning C4251: “google::protobuf::Reflection::tcparse_table_once_”:“absl::lts_20250814::once_flag”需要有 dll 接口以供“google::protobuf::Reflection”的客户端使用
+  (编译源文件“ServerMain.cpp”)
+      F:\Code\vcpkg\vcpkg\installed\x64-windows\include\absl\base\call_once.h(89,7):
+      参见“absl::lts_20250814::once_flag”的声明
+  
+F:\Code\GameServer\ServerMain.cpp(321,25): warning C4244: “参数”: 从“int64_t”转换到“const int”，可能丢失数据
+F:\Code\GameServer\ServerMain.cpp(349,28): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  正在生成代码...
+  GameServer.vcxproj -> F:\Code\GameServer\x64\Debug\GameServer.exe
+  'pwsh.exe' 不是内部或外部命令，也不是可运行的程序
+  或批处理文件。
